@@ -19,7 +19,7 @@ jobs:
       - name: Run CI check
         run: echo "CI Pipeline running on branch ${{ github.ref }}"
 
-      - name: Run on Main
-        run: echo "CI pipeline on main"
+      - name: Run on Develop
+        run: echo "CI pipeline on Develop"
 
 
